@@ -1,19 +1,17 @@
-variable "aws_eks_cluster_name" {
-  description = "value"
+variable "db_name" {
   type        = string
+  description = "Name for DB"
+  sensitive = true
 }
 
-
-variable "aws_iam_role_name" {
-  description = "value"
+variable "db_username" {
   type        = string
-}
-variable "aws_eks_node_group_name" {
-  description = "value"
-  type        = string
+  description = "Username for DB "
+  sensitive = true
 }
 
-# variable "admin_user_arn" {
-#   type        = string
-#   description = "The ARN of the IAM user that will be granted cluster administrator access."
-# }
+variable "db_password" {
+  type        = string
+  description = "Password for DB"
+  sensitive = true
+}
